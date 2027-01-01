@@ -4,7 +4,7 @@ A simple and interactive Tic Tac Toe game built using HTML, CSS, and JavaScript.
 
 🚀 Live Demo
 
-"Play Tic Tac Toe" (#)
+"Play Tic Tac Toe" (https://mr-jamil166.github.io/TicTacToa-games/)
 
 🛠️ Technologies Used
 
@@ -55,5 +55,6 @@ This is a beginner-friendly web development project created to practice HTML, CS
 
 ---
 
-Developed by Jamil
+Developed by Jamil😊
+
 [Visit My Profile](https://github.com/mr-jamil166)
