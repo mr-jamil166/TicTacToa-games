@@ -29,14 +29,6 @@ A simple and interactive Tic Tac Toe game built using HTML, CSS, and JavaScript.
 4. The first player to get three marks in a row, column, or diagonal wins.
 5. If all cells are filled without a winner, the game ends in a draw.
 
-📂 Project Structure
-
-Tic-Tac-Toe/
-│
-├── index.html
-├── style.css
-└── script.js
-
 💻 How to Run Locally
 
 1. Clone this repository:
@@ -51,7 +43,7 @@ Tic-Tac-Toe/
 
 📌 About This Project
 
-This is a beginner-friendly web development project created to practice HTML, CSS, and JavaScript. It helped me understand DOM manipulation, event handling, and basic game logic.kjkljo;
+This is a beginner-friendly web development project created to practice HTML, CSS, and JavaScript. It helped me understand DOM manipulation, event handling, and basic game logic.
 
 ---
 
