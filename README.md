@@ -51,7 +51,7 @@ Tic-Tac-Toe/
 
 📌 About This Project
 
-This is a beginner-friendly web development project created to practice HTML, CSS, and JavaScript. It helped me understand DOM manipulation, event handling, and basic game logic.
+This is a beginner-friendly web development project created to practice HTML, CSS, and JavaScript. It helped me understand DOM manipulation, event handling, and basic game logic.kjkljo;
 
 ---
 
